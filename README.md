@@ -65,13 +65,36 @@ The app addresses common customer-facing telecom challenges by providing an acce
 
 ## Persona
 
+**Carmen dela Cruz**, 62, retired public school teacher from Quezon City.
+
+> "I just want to see what I'm paying for, and read it without squinting."
+
 | Field | Details |
 |---|---|
-| Name | [Persona name] |
-| Age | [Age] |
-| Situation | Elderly user who is not comfortable with technology |
-| Needs | [Need 1], [Need 2], [Need 3] |
-| Pain points | [Pain point 1], [Pain point 2], [Pain point 3] |
+| Name | Carmen dela Cruz |
+| Age | 62 |
+| Gender | Female |
+| Location | Quezon City |
+| Occupation | Retired public school teacher |
+| Plan | Premium Fiber 100Mbps |
+
+**Background:** Carmen lives with her husband and two grandchildren. The household streams shows, the grandchildren do online schoolwork, and she video-calls her daughter abroad. She has low vision and is more comfortable in Filipino than in English. She used to pay bills in person at a payment center and now wants to manage her account from her phone on her own.
+
+### Needs
+
+| Need | Description |
+|---|---|
+| Readable, accessible screens | Adjustable text size, high contrast, and a screen reader so she can use every feature without help |
+| Clear view of usage and charges | A simple data meter, a breakdown of what uses the data, and a plain billing history, so nothing on the bill is a surprise |
+| Easy payment and reliable support | Pay through GCash without leaving home, and reach a real person by chat or hotline when something goes wrong |
+
+### Pain Points
+
+| Pain Point | Description |
+|---|---|
+| Small, low-contrast text | Most apps use tiny gray labels she cannot read, so she asks her grandchildren to check her account |
+| Surprise charges near the data cap | She cannot tell when the household is close to its limit, and she is unsure which add-on is worth buying |
+| Technical jargon and English-only help | FAQs and plan terms are hard to follow, and she gets stuck when a task is not explained in Filipino |
 
 ## Usability Test Results
 
