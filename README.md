@@ -8,7 +8,7 @@ Nova Telecommunications is a mobile app concept for managing telecom services in
 
 ## Prototype
 
-- **Figma prototype (view only):** [Paste link here]
+- **Figma prototype (view only):** [https://www.figma.com/design/Iq8NMxokbD5FAKuKBst6TE/W2-Lab-Activity--Design-Your-App-in-Figma?node-id=0-1&t=7RbnSAgMYGExdbX1-1]
 
 ## System Description
 
